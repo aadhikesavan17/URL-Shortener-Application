@@ -13,8 +13,8 @@ A fast URL shortening service built with Spring Boot and Redis, with a React fro
 ## System Architecture
 
 <p align="center">
-  <img width="100%" alt="Rate limiter architecture: allowed and blocked flow" src="PASTE-GITHUB-LINK-HERE" />
-</p>I -.->|"rate limit check (verify)"| Redis
+  <img width="100%" alt="Rate limiter: sliding window with Redis and Lua, 10 requests per 30 minutes" src="url-shortener-flow.gif" />
+</p>
 
 ---
 
