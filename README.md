@@ -12,9 +12,8 @@ A fast URL shortening service built with Spring Boot and Redis, with a React fro
 
 ## System Architecture
 
-<p align="center">
-  <img width="100%" alt="Rate limiter: sliding window with Redis and Lua, 10 requests per 30 minutes" src="url-shortener-flow.gif" />
-</p>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb42823c-cf9f-443f-b4fb-64b3146b1db4" />
+
 
 ---
 
