@@ -12,7 +12,7 @@ A fast URL shortening service built with Spring Boot and Redis, with a React fro
 
 ## System Architecture
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb42823c-cf9f-443f-b4fb-64b3146b1db4" />
+![URL shortener flow](https://raw.githubusercontent.com/aadhikesavan17/URL-Shortener-Application/main/url-shortener-flow.gif)
 
 
 ---
