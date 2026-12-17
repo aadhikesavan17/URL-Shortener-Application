@@ -39,12 +39,6 @@ A fast URL shortening service built with Spring Boot and Redis, with a React fro
 | **Expiry (TTL) on links** *(verify)* | Old links clean themselves up | Expired links return 404 and can't be recovered |
 | **Spring Boot** | Mature ecosystem, easy to extend | Heavier startup and memory use than lightweight runtimes |
 
-### Possible Improvements
-- Redis persistence, or MySQL as a durable store behind the cache
-- Click analytics per link
-- Custom aliases and link expiry options
-- Docker Compose for one-command setup
-
 ---
 
 ## Service Ports
